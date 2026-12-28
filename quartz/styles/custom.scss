@@ -3,7 +3,7 @@
 // Nubank HTML study guides: keep the original documents full-width
 // inside the garden chrome, and give "Open full page" a real document load
 // (Quartz SPA would otherwise intercept <a href="*.html">).
-body:has(article.nubank-guides) {
+body:has(article:is(.nubank-guides, .s-tier-guides)) {
   .page {
     max-width: 1600px;
   }
@@ -20,7 +20,8 @@ body:has(article.nubank-guides) {
 }
 
 article.nubank-guides,
-article.neetcode-150 {
+article.neetcode-150,
+article.s-tier-guides {
   .guide-open {
     margin: 0 0 12px;
   }
