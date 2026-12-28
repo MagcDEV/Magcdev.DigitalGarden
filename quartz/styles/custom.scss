@@ -2,14 +2,15 @@
 
 // Nubank HTML study guides: keep the original documents full-width
 // inside the garden chrome, and give "Open full page" a real document load
-// (Quartz SPA would otherwise intercept <a href="*.html">).
+// (Quartz SPA would otherwise intercept <a href="*.html">). The sidebar rule
+// needs the same specificity as Quartz's `.page > #quartz-body .sidebar`.
 body:has(article:is(.nubank-guides, .s-tier-guides)) {
   .page {
     max-width: 1600px;
-  }
 
-  .sidebar.right {
-    display: none;
+    > #quartz-body .sidebar.right {
+      display: none;
+    }
   }
 
   @media all and (min-width: 1200px) {
