@@ -4,7 +4,7 @@
 // inside the garden chrome, and give "Open full page" a real document load
 // (Quartz SPA would otherwise intercept <a href="*.html">). The sidebar rule
 // needs the same specificity as Quartz's `.page > #quartz-body .sidebar`.
-body:has(article:is(.nubank-guides, .s-tier-guides)) {
+body:has(article:is(.nubank-guides, .s-tier-guides, .jotpsych-guides)) {
   .page {
     max-width: 1600px;
 
@@ -22,7 +22,8 @@ body:has(article:is(.nubank-guides, .s-tier-guides)) {
 
 article.nubank-guides,
 article.neetcode-150,
-article.s-tier-guides {
+article.s-tier-guides,
+article.jotpsych-guides {
   .guide-open {
     margin: 0 0 12px;
   }
