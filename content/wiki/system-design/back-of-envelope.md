@@ -207,7 +207,6 @@ Do each drill in 60 seconds, aloud. Say the rate, the peak, the storage or the p
 
 ## Related
 
-- [[wiki/system-design/nubank-study-notes|Nubank lead system design study notes]]: the chargeback and ledger guides, where these numbers end in a design
 - [[wiki/system-design/scalability|Scalability]]
 - [[wiki/system-design/database-sharding|Database Sharding]]
 - [[wiki/system-design/caching|Caching Strategies]]

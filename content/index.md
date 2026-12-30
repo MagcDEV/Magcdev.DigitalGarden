@@ -48,12 +48,6 @@ One hour is enough. Do the four parts in this order.
 > [!abstract] [[wiki/system-design/index|System Design]]
 > Scalability, databases, caching, messaging — from fundamentals to classic interview problems.
 
-> [!abstract] [[wiki/ai-coding/index|AI-Assisted Coding]]
-> Building with an AI coding agent: decomposition, briefing in slices, reviewing every diff, and the interview rounds that grade it.
-
-> [!abstract] [[wiki/career/index|Career]]
-> Where the market pays and what to study next: career direction, a reading list, an AI coding practice plan and questions for interviews.
-
 > [!abstract] [[wiki/concepts/index|Core Concepts]]
 > SOLID, design patterns, clean code, testing, and cross-cutting engineering principles.
 

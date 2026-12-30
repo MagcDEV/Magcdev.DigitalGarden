@@ -1,28 +1,9 @@
 @use "./base.scss";
 
-// Nubank HTML study guides: keep the original documents full-width
-// inside the garden chrome, and give "Open full page" a real document load
-// (Quartz SPA would otherwise intercept <a href="*.html">). The sidebar rule
-// needs the same specificity as Quartz's `.page > #quartz-body .sidebar`.
-body:has(article:is(.nubank-guides, .s-tier-guides)) {
-  .page {
-    max-width: 1600px;
-
-    > #quartz-body .sidebar.right {
-      display: none;
-    }
-  }
-
-  @media all and (min-width: 1200px) {
-    #quartz-body {
-      grid-template-columns: 320px minmax(0, 1fr) 0;
-    }
-  }
-}
-
-article.nubank-guides,
-article.neetcode-150,
-article.s-tier-guides {
+// Guide pages (the NeetCode 150 pattern drill): keep the embedded document
+// full-width inside the garden chrome, and give "Open full page" a real
+// document load (Quartz SPA would otherwise intercept <a href="*.html">).
+article.neetcode-150 {
   .guide-open {
     margin: 0 0 12px;
   }

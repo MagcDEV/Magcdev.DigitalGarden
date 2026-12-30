@@ -1892,4 +1892,3 @@ Read the problem and look for these words first. This table is the first thing t
 - [[wiki/go/leetcode-snippets|Go LeetCode Snippets & Templates]]: short pieces of code to copy.
 - [[wiki/patterns/index|LeetCode Patterns]]: the pattern notes and the progress tracker.
 - [[wiki/dsa/index|Data Structures & Algorithms]]: the theory behind each structure.
-- [[wiki/ai-coding/nubank-ai-coding-interview#Go for the interview|Go for the AI coding interview]]: errors, tests and project code, which this path does not cover.
