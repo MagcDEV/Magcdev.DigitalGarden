@@ -21,7 +21,7 @@ content/
 └── index.md
 ```
 
-A **standalone guide** is a self-contained HTML page under `content/assets/<subject>/`, embedded from a wiki page with `cssclasses: [<subject>]` through an `<embed class="guide-frame">` plus an "Open full page" form. `content/wiki/system-design/nubank-study-notes.md` is the model. Use it for long, designed material: diagrams, mock interviews, one-card summaries, animations. Use markdown for everything else.
+A **standalone guide** is a self-contained HTML page under `content/assets/<subject>/`, embedded from a wiki page with `cssclasses: [<subject>]` through an `<embed class="guide-frame">` plus an "Open full page" form. `content/wiki/neetcode-150/pattern-drill.md` is the model. Use it for long, designed material: diagrams, mock interviews, one-card summaries, animations. Use markdown for everything else.
 
 Source files carry `processed` and `compiled_to` so the inbox can be swept later. A note may exist with no source behind it.
 

@@ -81,7 +81,7 @@ Splitting sentences can push a paragraph past six sentences. Split that paragrap
 
 ## Before and after
 
-From the October 2026 rewrite of the Nubank guides:
+From an October 2026 guide rewrite:
 
 > **Before** (34 words, two clauses joined by a semicolon): Synchronous network and ledger calls hold a database transaction open across a slow external hop; a timeout leaves the case in a state that doesn't match reality, and a retry can credit twice.
 >

@@ -32,7 +32,7 @@ content/
 └── index.md          ← Homepage
 ```
 
-**Standalone HTML guides.** Long, designed material (diagrams, mock interviews, one-card summaries) lives as a self-contained HTML page under `content/assets/<subject>/`, embedded from a wiki page that sets `cssclasses: [<subject>]`. `content/wiki/system-design/nubank-study-notes.md` is the model. Everything else is markdown.
+**Standalone HTML guides.** Long, designed material (diagrams, mock interviews, one-card summaries) lives as a self-contained HTML page under `content/assets/<subject>/`, embedded from a wiki page that sets `cssclasses: [<subject>]`. `content/wiki/neetcode-150/pattern-drill.md` is the model. Everything else is markdown.
 
 **Sources are optional.** A note may be written directly with no source file behind it. When a source file exists it carries `processed` and `compiled_to` so the inbox can be swept.
 
